@@ -1,0 +1,24 @@
+# Lambda Layer - Dependencies
+# Python 3.13+ (o la versión que uses en Lambda)
+
+# Environment variables
+python-dotenv==1.0.0
+
+# WebSocket
+websockets==14.1
+
+# HTTP Client
+aiohttp==3.11.11
+
+# Gmail API
+google-auth==2.36.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+google-api-python-client==2.155.0
+
+# AWS SDK (para S3 cache persistente)
+boto3==1.35.90
+botocore==1.35.90
+
+# Nota: Librerías estándar de Python no necesitan instalarse
+# json, asyncio, logging, os, uuid, base64 → ya incluidas en Lambda runtime
